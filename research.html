@@ -64,28 +64,33 @@
     </ul>
 
     <h2>Earlier work: battery state estimation</h2>
-    <p>For my M.Tech thesis at VNIT Nagpur I compared LSTM, GRU and hybrid CNN&ndash;LSTM models for estimating the state of charge and state of health of lithium-ion cells, using the NASA battery dataset. An enhanced genetic algorithm tuned the CNN&ndash;LSTM's hyperparameters, bringing the state-of-health error down to about 1.3% MAE. I also built a small STM32-based logger for cell voltage, current and temperature. Code: <a href="https://github.com/Sourabhjoshi1/EGA-CNN-LSTM-SoH-Degradation">EGA-CNN-LSTM-SoH-Degradation</a>.</p>
+    <p>For my M.Tech thesis at VNIT Nagpur I compared LSTM, GRU and hybrid CNN&ndash;LSTM models for estimating the state of charge and state of health of lithium-ion cells, using the NASA battery dataset. An enhanced genetic algorithm tunes the CNN&ndash;LSTM's convolutional and recurrent hyperparameters together. On a strictly chronological test split of three NASA cells, the model estimates state of health with a mean absolute error of 0.28% (R&sup2; = 0.9945). I also built a small STM32-based logger for cell voltage, current and temperature. Code: <a href="https://github.com/Sourabhjoshi1/EGA-CNN-LSTM-SoH-Degradation">EGA-CNN-LSTM-SoH-Degradation</a>.</p>
 
     <h2 id="publications">Publications</h2>
     <ol class="pubs" reversed>
       <li>
         <span class="title">Evaluation of Wide Bandgap Devices for Electric Vehicle Power Electronics.</span>
+        S. Joshi and A. Mitra.
         <span class="venue">10th IEEE International Conference on Power Electronics (IICPE 2026), MANIT Bhopal, December 2026.</span>
         <span class="status">Accepted</span>
         <a href="papers/wbg_devices_notes.pdf">PDF</a>
       </li>
       <li>
         <span class="title">Precise State-of-Health Estimation for Lithium-Ion Batteries Using EGA-Optimized Spatiotemporal Deep Learning.</span>
+        S. Joshi and A. Mitra.
         <span class="venue">10th IEEE International Conference on Power Electronics (IICPE 2026), MANIT Bhopal, December 2026.</span>
         <span class="status">Accepted</span>
         <a href="papers/SoH_Degradation_tracking_using_CNN_LSTM_EGA.pdf">PDF</a>
       </li>
       <li>
         <span class="title">A Comparative Analysis of Various Deep Learning Models for State-of-Charge Estimation in Lithium-Ion Batteries.</span>
-        <span class="venue">IEEE International Conference on Sustainable Technologies for Power and Energy Conversion (STPEC 2025), NIT Goa, December 2025.</span>
+        S. Joshi and A. Mitra.
+        <span class="venue">2025 IEEE 4th International Conference on Smart Technologies for Power, Energy and Control (STPEC), Goa, India, pp. 1&ndash;6.</span>
+        <a href="https://doi.org/10.1109/STPEC66316.2025.11490620">DOI</a> &middot;
         <a href="papers/soc_estimation_paper.pdf">PDF</a>
       </li>
     </ol>
+    <p class="caption">PDFs of the IICPE 2026 papers are the authors' accepted versions.</p>
     <p>See also my <a href="https://scholar.google.com/citations?user=Q3f0rjsAAAAJ">Google Scholar</a> and <a href="https://orcid.org/0009-0000-5207-1909">ORCID</a> profiles.</p>
 
     <h2>Tools</h2>
