@@ -1,0 +1,16 @@
+# Site settings for GitHub Pages (Jekyll). Only the blog uses these;
+# the other pages are plain HTML and are copied as they are.
+title: Sourabh Joshi
+description: Notes on power electronics, AI and other ideas.
+url: "https://sourabhjoshi1.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /blog/:year/:title/
+plugins:
+  - jekyll-feed
+feed:
+  path: blog/feed.xml
+exclude:
+  - LICENSE
+  - README.md
+  - BLOGGING.md

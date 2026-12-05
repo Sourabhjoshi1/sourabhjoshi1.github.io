@@ -1,0 +1,22 @@
+---
+layout: default
+title: Blog
+description: Notes by Sourabh Joshi on AI, power electronics and other ideas.
+---
+<h1>Blog</h1>
+<p>Notes on AI, power electronics, research and whatever else is on my mind. Written for myself first, so expect half-formed ideas alongside finished ones.</p>
+
+{% if site.posts.size > 0 %}
+<ul class="dated post-list">
+  {% for post in site.posts %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+    <span><a href="{{ post.url }}">{{ post.title }}</a>{% if post.description %}<br><span class="where">{{ post.description }}</span>{% endif %}</span>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>The first post is on its way.</p>
+{% endif %}
+
+<p class="caption">Follow new posts with the <a href="/blog/feed.xml">RSS feed</a>.</p>
