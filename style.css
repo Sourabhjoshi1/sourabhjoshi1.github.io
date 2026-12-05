@@ -45,7 +45,8 @@ a:focus-visible { outline: 2px solid var(--pcb); outline-offset: 2px; border-rad
 }
 .site-nav .name {
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 1.3rem;
+  letter-spacing: -0.005em;
   color: var(--ink);
   text-decoration: none;
   white-space: nowrap;
