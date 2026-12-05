@@ -66,8 +66,8 @@ p { margin: 0 0 1rem; max-width: var(--measure); }
 ul.plain { padding-left: 1.2rem; max-width: var(--measure); }
 ul.plain li { margin-bottom: 0.35rem; }
 
-.intro { display: grid; grid-template-columns: minmax(0, 1fr) 11rem; gap: 2.5rem; align-items: start; }
-.intro img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 3px; }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; gap: 2.5rem; align-items: start; }
+.intro img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; box-shadow: 0 0 0 1px var(--rule); }
 .role { font-family: "IBM Plex Sans", system-ui, sans-serif; color: var(--ink-soft); font-size: 1rem; margin-bottom: 1.25rem; }
 .contact-line { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 0.95rem; }
 
@@ -144,7 +144,7 @@ footer .small { grid-column: 1 / -1; margin: 0; font-size: 0.82rem; }
   .site-nav ul li:first-child { display: none; }
   h1 { font-size: 1.85rem; }
   .intro { grid-template-columns: 1fr; gap: 1.25rem; }
-  .intro img { width: 9rem; order: -1; }
+  .intro img { width: 10.5rem; order: -1; }
   .dated li { grid-template-columns: 1fr; gap: 0; }
   .chain { flex-direction: column; }
   .chain li + li { margin-left: 0; margin-top: 1.6rem; }
