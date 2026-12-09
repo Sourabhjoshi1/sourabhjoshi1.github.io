@@ -29,3 +29,7 @@ Imagine climbing twenty flights of stairs because the elevator is broken, only t
 So I sit staring at my screen, wondering how much of what I am learning today will still matter tomorrow.
 
 What am I even supposed to be working toward?
+
+Maybe the answer is the places that stay one hundred percent human. Work built on people being present with each other, like coaching and teaching. Or work done with your hands in the real world, like farming.
+
+AI can advise on both, but it cannot sit across from a nervous child at a chessboard, and it cannot grow a crop. Perhaps those are the things worth working toward.
