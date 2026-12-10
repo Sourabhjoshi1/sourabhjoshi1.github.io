@@ -166,3 +166,20 @@ footer .small { grid-column: 1 / -1; margin: 0; font-size: 0.82rem; }
 .post-body ul, .post-body ol { padding-left: 1.3rem; }
 .post-back { margin-top: 2.5rem; font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 0.95rem; }
 .post-list + .caption { margin-top: 1.75rem; }
+
+/* ---------- Publications with thumbnails ---------- */
+.pubs { list-style: none; padding-left: 0; max-width: 46rem; }
+.pubs li { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1.25rem; align-items: start; padding: 1rem 0; margin: 0; border-top: 1px solid var(--rule); }
+.pubs .thumb { display: block; background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; padding: 0.35rem; }
+.pubs .thumb img { display: block; width: 100%; height: 6.5rem; object-fit: contain; }
+.pubs .title, .pubs .authors, .pubs .venue, .pubs .summary, .pubs .links { display: block; }
+.pubs .title a { color: var(--ink); text-decoration: none; }
+.pubs .title a:hover { color: var(--pcb); text-decoration: underline; }
+.pubs .authors { margin-top: 0.2rem; }
+.pubs .summary { margin-top: 0.35rem; font-size: 0.95rem; }
+.pubs .links { margin-top: 0.35rem; font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 0.9rem; }
+.pubs .links a { margin-right: 0.9rem; }
+@media (max-width: 560px) {
+  .pubs li { grid-template-columns: 1fr; gap: 0.6rem; }
+  .pubs .thumb { max-width: 14rem; }
+}
