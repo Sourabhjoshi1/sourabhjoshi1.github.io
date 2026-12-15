@@ -183,3 +183,8 @@ footer .small { grid-column: 1 / -1; margin: 0; font-size: 0.82rem; }
   .pubs li { grid-template-columns: 1fr; gap: 0.6rem; }
   .pubs .thumb { max-width: 14rem; }
 }
+
+/* ---------- Figures in blog posts ---------- */
+.post-body figure { margin: 1.5rem 0; max-width: 26rem; }
+.post-body figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.post-body figcaption { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 0.85rem; color: var(--ink-soft); margin-top: 0.4rem; }
