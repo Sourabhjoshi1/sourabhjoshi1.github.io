@@ -1,6 +1,6 @@
 ---
 title: "Presenting at IICPE 2026, back at MANIT Bhopal"
-description: "Notes from the 10th IEEE India International Conference on Power Electronics, where I presented our work on battery state-of-health estimation."
+description: "Notes from the 10th IEEE India International Conference on Power Electronics, where I gave a talk on battery state-of-health estimation and a poster on wide-bandgap devices for EVs."
 tags: [conferences, power electronics, batteries]
 ---
 
@@ -27,7 +27,20 @@ The question behind the paper is simple: how much life is left in a battery? Sta
 
 We used a CNN-LSTM model. The CNN picks out patterns within each charge-discharge cycle, and the LSTM follows how those patterns change from cycle to cycle. An enhanced genetic algorithm (EGA) tuned the model's settings. On NASA's battery ageing data, the predictions followed the measured state of health closely, with an R&sup2; of 0.994.
 
-Our second paper at the conference, also with Dr. Mitra, compares Si, SiC and GaN power devices for electric vehicle power electronics. Both papers are on my [research page](/research.html).
+## The poster
+
+Our second paper, *Evaluation of Wide-Bandgap Devices for Electric Vehicle Power Electronics*, also with Dr. Mitra, was a poster presentation.
+
+<figure>
+  <img src="/images/blog/iicpe-2026/poster.jpg" alt="Sourabh Joshi standing next to the poster for the wide-bandgap devices paper at IICPE 2026" width="1600" height="1322" loading="lazy">
+  <figcaption>With the poster for the wide-bandgap devices paper (Paper ID 182).</figcaption>
+</figure>
+
+The paper asks how much SiC and GaN really help in a practical electric vehicle. We simulated losses for real commercial Si, SiC and GaN devices in a 100-kW, 800-V traction inverter and an 11-kW onboard charger, using values from the manufacturers' datasheets rather than assumed numbers.
+
+In the traction inverter, SiC cut the weighted loss from 681 W to 281 W, about 59% lower, while switching at twice the frequency. In the onboard charger, SiC is the better choice below about 139 kHz and GaN above it, where GaN's main benefit is smaller magnetics. Standing beside the poster meant explaining these results again and again to different people, each with their own questions, which turned out to be a great way to test how clearly I understood my own work.
+
+Both papers are on my [research page](/research.html).
 
 ## Why presenting matters
 
