@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+  <rect width="880" height="400" fill="#ffffff"/>
+  <text x="440" y="36" text-anchor="middle" font-size="20" font-weight="600" fill="#1c2024">Where AI helps in power electronics, and what stays with the engineer</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4b535c"/></marker></defs>
+  <g font-size="15">
+    <!-- stage boxes -->
+    <g>
+      <rect x="20" y="70" width="190" height="60" rx="6" fill="#1d6b52"/>
+      <text x="115" y="107" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">Design</text>
+      <rect x="240" y="70" width="190" height="60" rx="6" fill="#1d6b52"/>
+      <text x="335" y="107" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">Control</text>
+      <rect x="460" y="70" width="190" height="60" rx="6" fill="#1d6b52"/>
+      <text x="555" y="107" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">Testing</text>
+      <rect x="680" y="70" width="180" height="60" rx="6" fill="#1d6b52"/>
+      <text x="770" y="107" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">Publication</text>
+      <line x1="212" y1="100" x2="236" y2="100" stroke="#4b535c" stroke-width="2" marker-end="url(#a)"/>
+      <line x1="432" y1="100" x2="456" y2="100" stroke="#4b535c" stroke-width="2" marker-end="url(#a)"/>
+      <line x1="652" y1="100" x2="676" y2="100" stroke="#4b535c" stroke-width="2" marker-end="url(#a)"/>
+    </g>
+    <!-- row labels -->
+    <text x="20" y="166" font-size="13" font-weight="600" fill="#1d6b52">AI CAN SPEED UP</text>
+    <text x="20" y="296" font-size="13" font-weight="600" fill="#1c2024">STAYS WITH THE ENGINEER</text>
+    <!-- AI row -->
+    <g fill="#1c2024">
+      <rect x="20" y="176" width="190" height="96" rx="6" fill="#f3f5f4" stroke="#d9dde1"/>
+      <text x="32" y="202">Fast surrogate loss</text><text x="32" y="222">models, magnetics</text><text x="32" y="242">and design-space</text><text x="32" y="262">search</text>
+      <rect x="240" y="176" width="190" height="96" rx="6" fill="#f3f5f4" stroke="#d9dde1"/>
+      <text x="252" y="202">Controller tuning,</text><text x="252" y="222">state estimation</text><text x="252" y="242">(SoC, SoH), fault</text><text x="252" y="262">detection</text>
+      <rect x="460" y="176" width="190" height="96" rx="6" fill="#f3f5f4" stroke="#d9dde1"/>
+      <text x="472" y="202">Sorting waveforms,</text><text x="472" y="222">spotting anomalies,</text><text x="472" y="242">writing test and</text><text x="472" y="262">analysis scripts</text>
+      <rect x="680" y="176" width="180" height="96" rx="6" fill="#f3f5f4" stroke="#d9dde1"/>
+      <text x="692" y="202">Literature search,</text><text x="692" y="222">language polish,</text><text x="692" y="242">LaTeX and plots</text>
+    </g>
+    <!-- human row -->
+    <g fill="#1c2024">
+      <rect x="20" y="306" width="190" height="80" rx="6" fill="#ffffff" stroke="#1c2024"/>
+      <text x="32" y="332">Choosing the</text><text x="32" y="352">topology and the</text><text x="32" y="372">trade-offs</text>
+      <rect x="240" y="306" width="190" height="80" rx="6" fill="#ffffff" stroke="#1c2024"/>
+      <text x="252" y="332">Proving stability</text><text x="252" y="352">and safety limits</text>
+      <rect x="460" y="306" width="190" height="80" rx="6" fill="#ffffff" stroke="#1c2024"/>
+      <text x="472" y="332">Building the board,</text><text x="472" y="352">probing it, trusting</text><text x="472" y="372">the measurement</text>
+      <rect x="680" y="306" width="180" height="80" rx="6" fill="#ffffff" stroke="#1c2024"/>
+      <text x="692" y="332">The claims, and</text><text x="692" y="352">standing behind</text><text x="692" y="372">them</text>
+    </g>
+  </g>
+</svg>
