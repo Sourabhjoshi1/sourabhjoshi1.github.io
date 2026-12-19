@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reminix: a chatbot that remembers and forgets | Sourabh Joshi</title>
+<meta name="description" content="Try Reminix, a small chatbot with emotion-tagged memory that forgets over time, recalls the past on its own and teases you in Dutch. Runs in your browser.">
+<meta name="author" content="Sourabh Joshi">
+<link rel="canonical" href="https://sourabhjoshi1.github.io/reminix.html">
+<meta property="og:title" content="Reminix: a chatbot that remembers and forgets">
+<meta property="og:description" content="Try Reminix, a small chatbot with emotion-tagged memory that forgets over time, recalls the past on its own and teases you in Dutch. Runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sourabhjoshi1.github.io/reminix.html">
+<meta property="og:image" content="https://sourabhjoshi1.github.io/sourabh.jpeg">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Sourabh Joshi">
+<meta name="theme-color" content="#1d6b52">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon/android-chrome-192x192.png">
+<link rel="apple-touch-icon" href="favicon/android-chrome-192x192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rx{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:1.5rem;margin:1.5rem 0 2rem;max-width:62rem}
+.rx-chat{border:1px solid var(--rule);border-radius:6px;display:flex;flex-direction:column;min-height:28rem}
+.rx-log{flex:1;padding:1rem;overflow-y:auto;max-height:30rem;font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:.95rem}
+.rx-log p{margin:0 0 .7rem;max-width:85%;padding:.5rem .75rem;border-radius:10px;line-height:1.45}
+.rx-log .you{margin-left:auto;background:var(--pcb);color:#fff}
+.rx-log .bot{background:var(--wash)}
+.rx-log .sys{max-width:100%;text-align:center;color:var(--ink-soft);font-size:.8rem;background:none;padding:0}
+.rx-log .empty{max-width:100%;color:var(--ink-soft);background:none}
+.rx-form{display:flex;gap:.5rem;padding:.75rem;border-top:1px solid var(--rule)}
+.rx-form input{flex:1;font:inherit;font-family:"IBM Plex Sans",system-ui,sans-serif;padding:.55rem .7rem;border:1px solid var(--rule);border-radius:4px}
+.rx button{font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:.85rem;padding:.5rem .8rem;border-radius:4px;border:1px solid var(--pcb);background:var(--pcb);color:#fff;cursor:pointer}
+.rx button.ghost,.rx-time button{background:#fff;color:var(--pcb)}
+.rx button:focus-visible,.rx input:focus-visible{outline:2px solid var(--pcb);outline-offset:2px}
+.rx-time{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:0 .75rem .75rem;font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:.85rem}
+.rx-time span{margin-right:auto;color:var(--ink-soft)}
+.rx-mem h2{margin-top:0;font-size:1.1rem}
+.rx-mem ul{list-style:none;padding:0;margin:0;font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:.85rem}
+.rx-mem li{padding:.5rem 0;border-top:1px solid var(--rule)}
+.rx-mem li.faded{opacity:.45}
+.rx-mem .meta{display:flex;justify-content:space-between;color:var(--ink-soft);font-size:.78rem;margin-top:.25rem}
+.rx-mem .bar{height:4px;background:var(--rule);border-radius:2px;margin-top:.3rem}
+.rx-mem .bar i{display:block;height:100%;background:var(--pcb);border-radius:2px}
+@media (max-width:760px){.rx{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="name" href="index.html">Sourabh Joshi</a>
+    <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="blog/">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="chess.html">Chess</a></li>
+      <li><a href="Sourabh_Joshi_CV.pdf">CV</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="content">
+  <div class="wrap">
+    <h1>Reminix</h1>
+    <p>Reminix is a small chatbot whose memory works a little like a person's. It tags what you tell it with an emotion, forgets unimportant things over time, keeps emotional memories longer, and sometimes brings up the past on its own. It also teases you in Dutch. Use the buttons to skip ahead in time and watch memories fade.</p>
+    <p class="caption">Everything runs in your browser and is stored only on this device. Source code on <a href="https://github.com/Sourabhjoshi1/-Reminix-The-Chatbot-That-Feels-Familiar">GitHub</a>.</p>
+
+    <div class="rx">
+      <section class="rx-chat" aria-label="Chat">
+        <div class="rx-log" id="log" role="log" aria-live="polite"></div>
+        <form class="rx-form" id="form">
+          <label for="msg" class="sr-only">Message</label>
+          <input id="msg" autocomplete="off" placeholder="Tell Reminix something, e.g. I'm nervous about my exam tomorrow" required>
+          <button type="submit">Send</button>
+        </form>
+        <div class="rx-time">
+          <span id="today">Day 0</span>
+          <button type="button" data-skip="1">Skip 1 day</button>
+          <button type="button" data-skip="7">Skip 1 week</button>
+          <button type="button" id="reset" class="ghost">Forget everything</button>
+        </div>
+      </section>
+      <section class="rx-mem" aria-label="Memories">
+        <h2>What Reminix remembers</h2>
+        <p class="caption" id="stats"></p>
+        <ul id="mems"></ul>
+      </section>
+    </div>
+
+    <h2>How it works</h2>
+    <p>Each memory's strength halves every <em>half-life</em>, which is 3 days for a neutral fact, up to 4 times longer for a strong emotion, and longer again each time the memory is recalled. Below 5% strength a memory fades and is no longer used. When you write, Reminix looks for older memories that share words with your message; if none match, it may bring up an emotional memory from at least a day ago.</p>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <address>
+      <strong>Sourabh Joshi</strong><br>
+      Lab 308, 2nd Floor, Department of Electrical Engineering<br>
+      Indian Institute of Technology Roorkee<br>
+      Roorkee, Uttarakhand 247667, India<br>
+      <a href="mailto:sourabh.ee@sric.iitr.ac.in">sourabh.ee@sric.iitr.ac.in</a>
+    </address>
+    <div>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/sourabhk-nitb">LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=Q3f0rjsAAAAJ">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0009-0000-5207-1909">ORCID</a></li>
+        <li><a href="https://www.researchgate.net/profile/Sourabh-Joshii">ResearchGate</a></li>
+        <li><a href="https://github.com/sourabhjoshi1">GitHub</a></li>
+        <li><a href="https://www.chessdepth.in">ChessDepth</a></li>
+      </ul>
+    </div>
+    <p class="small">&copy; 2026 Sourabh Joshi. Last updated December 2026.</p>
+  </div>
+</footer>
+<script src="reminix/reminix.js"></script>
+</body>
+</html>
