@@ -193,3 +193,6 @@ footer .small { grid-column: 1 / -1; margin: 0; font-size: 0.82rem; }
 /* ---------- Project links ---------- */
 p.links { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 0.9rem; margin-top: -0.25rem; }
 p.links a { margin-right: 1rem; }
+
+/* ---------- Home: research interests ---------- */
+.intro .interests { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 0.92rem; color: var(--ink-soft); margin-top: -0.4rem; }

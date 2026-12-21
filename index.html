@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -74,6 +76,7 @@
       <div>
         <h1>Sourabh Joshi</h1>
         <p class="role">PhD scholar and Junior Research Fellow, Department of Electrical Engineering, IIT Roorkee</p>
+      <p class="interests">Research interests: GaN and SiC power converters, high-voltage power supplies for space, EV power electronics, battery state estimation, machine learning for power electronics.</p>
         <p>I work on power electronics for spacecraft. My PhD research is on GaN-based, high-voltage power conditioners that supply the travelling wave tube amplifiers (TWTAs) used in satellite communication. The work is part of an ISRO-sponsored project at IIT Roorkee, and covers converter design, simulation, the high-frequency transformer, and protection against faults such as arcs.</p>
         <p>Before this I did my M.Tech at VNIT Nagpur, where I worked on deep-learning models for estimating the state of charge and state of health of lithium-ion batteries. Outside research, I coach chess and co-founded <a href="https://www.chessdepth.in">ChessDepth</a>.</p>
         <p>I am open to research collaborations, new research ideas, talks and invitations. <a href="contact.html">Get in touch</a>, or <a href="https://cal.com/sourabh-joshi">set up a call</a>.</p>
@@ -84,8 +87,9 @@
 
     <h2>News</h2>
     <ul class="dated">
+      <li><time datetime="2026-12-19">Dec 2026</time><span>Released <a href="reminix.html">Reminix</a>, a chatbot whose memory fades like a person's, with a demo that runs in the browser.</span></li>
       <li><time datetime="2026-12-14">Dec 2026</time><span>Presented two papers with Dr. Arghya Mitra at IEEE IICPE 2026, MANIT Bhopal: a talk on battery state-of-health estimation, and a poster comparing Si, SiC and GaN devices in a 100-kW traction inverter and an 11-kW onboard charger. <a href="blog/2026/presenting-at-iicpe-2026/">Notes from the conference</a>.</span></li>
-      <li><time datetime="2026-11">Nov 2026</time><span>Launched <a href="https://www.chessdepth.in/ai/">ChessDepth AI</a>, a browser tool that reads chess positions from screenshots and book diagrams.</span></li>
+      <li><time datetime="2026-11">Nov 2026</time><span>Launched <a href="https://www.chessdepth.in/ai/">DepthVision</a> (first released as ChessDepth AI), a browser tool that reads chess positions from screenshots and book diagrams.</span></li>
       <li><time datetime="2026-07">Jul 2026</time><span>Joined IIT Roorkee as a PhD scholar and Junior Research Fellow on an ISRO-sponsored GaN power conditioner project.</span></li>
       <li><time datetime="2026-06">Jun 2026</time><span>Completed my M.Tech in Power Electronics and Drives at VNIT Nagpur.</span></li>
       <li><time datetime="2025-12">Dec 2025</time><span>Paper on deep-learning models for battery state-of-charge estimation at IEEE STPEC 2025, NIT Goa.</span></li>
@@ -136,8 +140,30 @@
     </ol>
     <p class="caption">PDFs of the IICPE 2026 papers are the authors' versions. Full list on <a href="https://scholar.google.com/citations?user=Q3f0rjsAAAAJ">Google Scholar</a>.</p>
 
+    <h2>Talks and presentations</h2>
+    <ul class="dated">
+      <li><time datetime="2026-12-14">Dec 2026</time><span>Precise state-of-health estimation for lithium-ion batteries (oral). IEEE IICPE 2026, MANIT Bhopal. <a href="blog/2026/presenting-at-iicpe-2026/">Notes</a></span></li>
+      <li><time datetime="2026-12-14">Dec 2026</time><span>Evaluation of wide-bandgap devices for EV power electronics (poster). IEEE IICPE 2026, MANIT Bhopal.</span></li>
+    </ul>
+
+    <h2>Projects</h2>
+    <ul class="dated">
+      <li><span class="when">Software</span><span><a href="https://www.chessdepth.in/ai/">DepthVision</a>: reads a chess position from a photo or screenshot, entirely in the browser.</span></li>
+      <li><span class="when">Software</span><span><a href="reminix.html">Reminix</a>: a chatbot with emotion-tagged memory that forgets over time.</span></li>
+      <li><span class="when">Code</span><span><a href="https://github.com/Sourabhjoshi1/EGA-CNN-LSTM-SoH-Degradation">Battery state-of-health estimator</a>: CNN&ndash;LSTM tuned by an enhanced genetic algorithm.</span></li>
+    </ul>
+    <p class="caption">All projects on the <a href="projects.html">projects page</a>.</p>
+
+    <h2>Recent writing</h2>
+    <ul class="dated">
+{%- for post in site.posts limit:3 %}
+      <li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d %b %Y' }}</time><span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span></li>
+{%- endfor %}
+    </ul>
+    <p class="caption">More on the <a href="blog/">blog</a>.</p>
+
     <h2>Beyond research</h2>
-    <p>I am an Arena FIDE Master and have coached chess for several years. I co-founded <a href="https://www.chessdepth.in">ChessDepth</a>, an online academy with students in India, the UK and elsewhere, and built <a href="https://www.chessdepth.in/ai/">ChessDepth AI</a>, which reads chess positions from screenshots and book diagrams. More on the <a href="chess.html">chess page</a>. I also write occasionally on my <a href="blog/">blog</a>, and you can try <a href="reminix.html">Reminix</a>, a small chatbot I built whose memory fades like a person's.</p>
+    <p>I am an Arena FIDE Master and have coached chess for several years. I co-founded <a href="https://www.chessdepth.in">ChessDepth</a>, an online academy with students in India, the UK and elsewhere, and built <a href="https://www.chessdepth.in/ai/">DepthVision</a>, which reads chess positions from screenshots and book diagrams. More on the <a href="chess.html">chess page</a>. I also write occasionally on my <a href="blog/">blog</a>, and you can try <a href="reminix.html">Reminix</a>, a small chatbot I built whose memory fades like a person's.</p>
   </div>
 </main>
 <footer>
