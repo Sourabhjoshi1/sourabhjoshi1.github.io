@@ -117,9 +117,21 @@
         <li><a href="https://www.chessdepth.in">ChessDepth</a></li>
       </ul>
     </div>
-    <p class="small">&copy; 2026 Sourabh Joshi. Last updated December 2026.</p>
+    <p class="small">&copy; 2026 Sourabh Joshi. Last updated December 2026. <span id="views" class="views"></span></p>
   </div>
 </footer>
 <script src="reminix/reminix.js"></script>
+<script data-goatcounter="https://sourabhjoshi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+  /* Total site views from GoatCounter, shown in the footer */
+  (function () {
+    var el = document.getElementById("views");
+    if (!el || !window.fetch) return;
+    fetch("https://sourabhjoshi.goatcounter.com/counter/TOTAL.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d && d.count) el.textContent = "\u00b7 " + d.count + " views"; })
+      .catch(function () {});
+  })();
+</script>
 </body>
 </html>
