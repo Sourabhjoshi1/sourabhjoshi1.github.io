@@ -69,14 +69,14 @@ The full game:
 >
 > 1.d4 Nf6 2.c4 e6 3.Nc3 d5 4.g3 c5 5.e3 dxc4 6.Qa4+ Bd7 7.Qc2 Bc6 8.f3 cxd4 9.exd4 Qxd4 10.Bg2 Bc5 11.Nh3 Na6 12.a3 O-O-O 13.Bf4 e5 14.Rd1 exf4! 15.Rxd4 Bxd4 16.Nxf4 Rhe8+ 17.Kf1 Bb6 18.Bh3+ Kb8 19.Bg2 Nc5 20.Nfe2 Nb3 21.a4 Nd2+ 22.Ke1 Bxf3 23.Bxf3 Nxf3+ 24.Kf1 Ng4 25.Qxh7 Nd2+ 26.Kg2 Ne3+ 27.Kf2 Rh8 28.Qxg7 Nf5+ 0–1
 
-Computer analysis of the game:
+Computer analysis of the game on Lichess:
 
-| | Accuracy | Inaccuracies | Mistakes | Blunders |
-|---|---|---|---|---|
-| Sourabh Joshi (Black) | 89% | 0 | 0 | 0 |
-| Anil Kumar Gairola (White) | 81% | 0 | 1 (19.Bg2) | 2 (6.Qa4+, 7.Qc2) |
+| | Accuracy | Opening | Middlegame | Average centipawn loss | Inaccuracies | Mistakes | Blunders |
+|---|---|---|---|---|---|---|---|
+| Sourabh Joshi (Black) | 98% | 99% | 97% | 17 | 0 | 0 | 0 |
+| Anil Kumar Gairola (White) | 82% | 66% | 90% | 55 | 0 | 1 (19.Bg2) | 2 (6.Qa4+, 7.Qc2) |
 
-I am proudest of the first row. In a rapid game, in the last round, with a category title at stake, I did not make a single inaccuracy, sacrifice included.
+I am proudest of the first row. In a rapid game, in the last round, with a category title at stake, I played at 98% accuracy without a single inaccuracy, sacrifice included.
 
 ## What I took away
 
