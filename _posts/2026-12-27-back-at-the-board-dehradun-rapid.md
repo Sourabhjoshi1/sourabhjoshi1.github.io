@@ -1,6 +1,6 @@
 ---
 title: "Back at the board: category champion in Dehradun"
-description: "Notes from the 1st Vedic Dehradun International Open FIDE Rated Rapid: 7 out of 9, 20th of more than 400 players, champion of the 1400–1600 rating category, and a final-round queen sacrifice, 15...exf4!"
+description: "Notes from the 1st Vedic Dehradun International Open FIDE Rated Rapid: 7 out of 9, 20th of more than 400 players, champion of the 1400–1600 rating category, and a final-round queen sacrifice, ...exf4!"
 tags: [chess, tournaments]
 ---
 
@@ -45,18 +45,18 @@ Here is the critical moment. White has just played Rd1, attacking my queen on d4
 
 <figure>
   <img src="/images/blog/dehradun-rapid-2026/queen-sacrifice.svg" alt="Chess position from Black's side: White has just played Rd1 attacking the black queen on d4; Black plays exf4" width="480" height="480" loading="lazy">
-  <figcaption>Black to move after 15.Rd1. I played 15...exf4!, leaving the queen where it is.</figcaption>
+  <figcaption>Black to move after Rd1. I played ...exf4!, leaving the queen where it is.</figcaption>
 </figure>
 
-The natural move is to save the queen. Instead I took the bishop on f4 and let White have her. After 16.Rxd4 Bxd4 the count is a queen for a rook and a bishop, so I am only about a pawn down on paper. The real point is everything else on the board:
+The natural move is to save the queen. Instead I took the bishop on f4 and let White have her. After Rxd4 Bxd4 the count is a queen for a rook and a bishop, so I am only about a pawn down on paper. The real point is everything else on the board:
 
 - White's king is stuck on e1 with the e-file wide open, so ...Rhe8+ comes with tempo.
 - My bishop on d4 controls the dark squares around the king and eyes f2 and e3.
 - My knights head for b4, c5 and d3, and the f4 pawn breaks open the kingside with ...fxg3.
 
-White's pieces are scattered on h3, c3 and g2 and cannot coordinate in time to defend. If White declines the queen, it is worse: moves like 16.Qe2 or 16.Kf1 leave White a piece down with the same open king.
+White's pieces are scattered on h3, c3 and g2 and cannot coordinate in time to defend. If White declines the queen, it is worse: moves like Qe2 or Kf1 leave White a piece down with the same open king.
 
-When I checked the game with an engine afterwards, 15...exf4 came out as one of the two best moves in the position, alongside the quieter 15...Qxd1+ 16.Nxd1 exf4. Both win, but only one of them makes for a story. It is never an easy decision in a rapid game with the clock running, but the position called for it, the attack worked, and I won.
+When I checked the game with an engine afterwards, ...exf4 came out as one of the two best moves in the position, alongside the quieter ...Qxd1+ Nxd1 exf4. Both win, but only one of them makes for a story. It is never an easy decision in a rapid game with the clock running, but the position called for it, the attack worked, and I won.
 
 ## What I took away
 
