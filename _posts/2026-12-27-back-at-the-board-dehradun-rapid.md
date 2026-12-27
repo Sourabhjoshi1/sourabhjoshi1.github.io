@@ -15,7 +15,7 @@ Twenty plus ten is a comfortable time control for rapid. The increment means you
 
 ## The result
 
-I finished with **7 points out of 9**, placed **20th overall** out of more than 400 players after starting as number 75 in the rankings, and won the **Rating 1400–1600 category** as its champion, with a trophy and a certificate of merit.
+I finished with **7 points out of 9**, placed **20th overall** out of more than 400 players after starting as number 75 in the rankings, and won the **Rating 1400–1600 category** as its champion, with a trophy, a certificate of merit and a **$50** cash prize.
 
 My performance rating for the event was **1703**, about 170 points above my rating of 1530. My FIDE rapid rating stays almost the same (−0.4): six of my seven wins came against players without a FIDE rating, and those games do not count towards the rating. Only the three games against rated players count, and in those I won one and lost two. The full standings are on [chess-results.com](https://chess-results.com/tnr1550692.aspx?lan=1&art=9&snr=75).
 
