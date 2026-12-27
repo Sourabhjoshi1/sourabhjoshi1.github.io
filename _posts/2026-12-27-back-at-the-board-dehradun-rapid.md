@@ -1,6 +1,6 @@
 ---
-title: "Back at the board: 7/9 and a queen sacrifice in Dehradun"
-description: "Notes from the 1st Vedic Dehradun International Open FIDE Rated Rapid, my first serious tournament in a while: nine rounds, 7 points and a final-round queen sacrifice."
+title: "Back at the board: category champion in Dehradun"
+description: "Notes from the 1st Vedic Dehradun International Open FIDE Rated Rapid: 7 out of 9, 20th of more than 400 players, champion of the 1400–1600 rating category, and a final-round queen sacrifice."
 tags: [chess, tournaments]
 ---
 
@@ -12,9 +12,16 @@ The 1st Vedic Dehradun International Open FIDE Rated Rapid was held on 26 and 27
 
 Twenty plus ten is a comfortable time control for rapid. The increment means you rarely lose only on the clock, and there is time to calculate properly at the critical moments.
 
-## My games
+## The result
 
-I finished with **7 points out of 9**.
+I finished with **7 points out of 9**, placed **20th overall** out of more than 400 players after starting as number 75 in the rankings, and won the **Rating 1400–1600 category** as its champion, with a trophy and a certificate of merit.
+
+<figure>
+  <img src="/images/blog/dehradun-rapid-2026/trophy-presentation.jpg" alt="Sourabh Joshi receiving the trophy on stage in front of the 1st Vedic Dehradun International Open banner" width="1280" height="1024" loading="lazy">
+  <figcaption>Receiving the trophy for the Rating 1400–1600 category.</figcaption>
+</figure>
+
+## My games
 
 | Round | Opponent | Rating | Colour | Result |
 |---|---|---|---|---|
@@ -44,5 +51,9 @@ I will add the full game, with the position before the sacrifice and my analysis
 - **Rapid rewards solid play.** Most of my points came from avoiding mistakes, not from brilliance.
 - **Losses to stronger players are the most useful games.** Those two are the ones I will study first.
 - **Coaching and playing feed each other.** Explaining ideas to students every week kept my understanding fresh, even without tournament practice.
+
+<figure>
+  <img src="/images/blog/dehradun-rapid-2026/trophy-certificate.jpg" alt="Sourabh Joshi smiling with the champion trophy and certificate of merit" width="981" height="1280" loading="lazy">
+</figure>
 
 It felt good to be back. I do not plan to play every weekend, but I will be looking for the next one.
