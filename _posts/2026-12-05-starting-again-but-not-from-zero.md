@@ -1,4 +1,5 @@
 ---
+location: "Roorkee, Uttarakhand, India"
 title: "Starting again, but not from zero"
 description: "AI has raised the bar for accuracy in research. What still counts is the work it can't do for us."
 tags: [AI, research]

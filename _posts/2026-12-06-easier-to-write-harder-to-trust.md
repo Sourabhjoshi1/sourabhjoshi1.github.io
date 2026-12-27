@@ -1,4 +1,5 @@
 ---
+location: "Roorkee, Uttarakhand, India"
 title: "Easier to write, harder to trust"
 description: "AI has made producing a research paper fast. Judging whether a paper can be believed has not become any easier."
 tags: [AI, research]

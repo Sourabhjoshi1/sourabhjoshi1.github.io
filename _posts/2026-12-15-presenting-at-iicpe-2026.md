@@ -1,4 +1,5 @@
 ---
+location: "Bhopal, Madhya Pradesh, India"
 title: "Presenting at IICPE 2026, back at MANIT Bhopal"
 description: "Notes from the 10th IEEE India International Conference on Power Electronics, where I gave a talk on battery state-of-health estimation and a poster on wide-bandgap devices for EVs."
 tags: [conferences, power electronics, batteries]

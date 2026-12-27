@@ -1,4 +1,5 @@
 ---
+location: "Roorkee, Uttarakhand, India"
 title: "Everything adds value"
 description: "A few words against blanket advice: on salaries, AI and jobs, degrees, sitting on the bench, and reading fiction."
 tags: [life, careers]

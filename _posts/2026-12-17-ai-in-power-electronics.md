@@ -1,4 +1,5 @@
 ---
+location: "Roorkee, Uttarakhand, India"
 title: "AI in power electronics: what changes, and what does not"
 description: "How AI is changing converter design, control and publishing in power electronics, and why the bench still decides what is true."
 tags: [AI, power electronics, research]

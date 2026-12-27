@@ -1,4 +1,5 @@
 ---
+location: "Roorkee, Uttarakhand, India"
 title: "The elevator is working again"
 description: "I spent years learning how to work with AI. Then a single model update made most of it obsolete. What am I supposed to be working toward?"
 tags: [AI, learning]
