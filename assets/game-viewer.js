@@ -90,7 +90,7 @@
       status.textContent = label(ply);
       moveEls.forEach((el, i) => el && el.classList.toggle("current", i === ply));
       const cur = moveEls[ply];
-      if (cur) list.scrollTop = cur.offsetTop - list.offsetTop - list.clientHeight / 2;
+      if (cur) list.scrollTop = cur.offsetTop - list.clientHeight / 2;
     }
     go(ply);
   });
