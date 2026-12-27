@@ -71,10 +71,20 @@ The full game:
 
 Computer analysis of the game on Lichess:
 
-| | Accuracy | Opening | Middlegame | Average centipawn loss | Inaccuracies | Mistakes | Blunders |
-|---|---|---|---|---|---|---|---|
-| Sourabh Joshi (Black) | 98% | 99% | 97% | 17 | 0 | 0 | 0 |
-| Anil Kumar Gairola (White) | 82% | 66% | 90% | 55 | 0 | 1 (19.Bg2) | 2 (6.Qa4+, 7.Qc2) |
+<table class="stats">
+  <thead>
+    <tr><th scope="col"></th><th scope="col">Me<br><span>Black, 1530</span></th><th scope="col">Gairola<br><span>White, 1610</span></th></tr>
+  </thead>
+  <tbody>
+    <tr class="headline"><th scope="row">Accuracy</th><td class="good">98%</td><td>82%</td></tr>
+    <tr><th scope="row">Opening</th><td class="good">99%</td><td>66%</td></tr>
+    <tr><th scope="row">Middlegame</th><td class="good">97%</td><td>90%</td></tr>
+    <tr><th scope="row">Average centipawn loss</th><td class="good">17</td><td>55</td></tr>
+    <tr><th scope="row">Inaccuracies</th><td>0</td><td>0</td></tr>
+    <tr><th scope="row">Mistakes</th><td>0</td><td>1 <span>19.Bg2</span></td></tr>
+    <tr><th scope="row">Blunders</th><td>0</td><td>2 <span>6.Qa4+, 7.Qc2</span></td></tr>
+  </tbody>
+</table>
 
 I am proudest of the first row. In a rapid game, in the last round, with a category title at stake, I played at 98% accuracy without a single inaccuracy, sacrifice included.
 
