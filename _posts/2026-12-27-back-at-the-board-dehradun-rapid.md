@@ -114,3 +114,5 @@ I am proudest of the first row. In a rapid game, in the last round, with a categ
 </figure>
 
 It felt good to be back. I do not plan to play every weekend, but I will be looking for the next one.
+
+<p class="signature">— Sourabh Joshi<br><time datetime="2026-12-27">27 December 2026</time></p>
