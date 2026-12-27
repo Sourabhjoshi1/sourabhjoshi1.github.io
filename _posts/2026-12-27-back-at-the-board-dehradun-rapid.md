@@ -1,4 +1,5 @@
 ---
+location: "Dehradun, Uttarakhand, India"
 title: "Back at the board: category champion in Dehradun"
 description: "Notes from the 1st Vedic Dehradun International Open FIDE Rated Rapid: 7 out of 9, 20th of more than 400 players, champion of the 1400–1600 rating category, and a final-round queen sacrifice, ...exf4!"
 tags: [chess, tournaments]
