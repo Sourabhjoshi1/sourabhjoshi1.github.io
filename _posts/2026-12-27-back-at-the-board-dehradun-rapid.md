@@ -42,22 +42,32 @@ My two losses came against the two highest-rated players I faced, both of whom f
 
 The final game was the one I will remember. I had Black against Anil Kumar Gairola, rated 1610 and also on 6 points, so the game decided a lot for both of us.
 
-Here is the critical moment. White has just played Rd1, attacking my queen on d4.
+Here is the critical moment. White has just played 14.Rd1, attacking my queen on d4.
 
 <figure>
   <img src="/images/blog/dehradun-rapid-2026/queen-sacrifice.svg" alt="Chess position from Black's side: White has just played Rd1 attacking the black queen on d4; Black plays exf4" width="480" height="480" loading="lazy">
-  <figcaption>Black to move after Rd1. I played ...exf4!, leaving the queen where it is.</figcaption>
+  <figcaption>Black to move after 14.Rd1. I played 14...exf4!, leaving the queen where it is.</figcaption>
 </figure>
 
-The natural move is to save the queen. Instead I took the bishop on f4 and let White have her. After Rxd4 Bxd4 the count is a queen for a rook and a bishop, so I am only about a pawn down on paper. The real point is everything else on the board:
+The natural move is to save the queen. Instead I took the bishop on f4 and let White have her. After 15.Rxd4 Bxd4 the count is a queen for a rook and a bishop, so I am only about a pawn down on paper. The real point is everything else on the board:
 
 - White's king is stuck on e1 with the e-file wide open, so ...Rhe8+ comes with tempo.
 - My bishop on d4 controls the dark squares around the king and eyes f2 and e3.
 - My knights head for b4, c5 and d3, and the f4 pawn breaks open the kingside with ...fxg3.
 
-White's pieces are scattered on h3, c3 and g2 and cannot coordinate in time to defend. If White declines the queen, it is worse: moves like Qe2 or Kf1 leave White a piece down with the same open king.
+White's pieces are scattered on h3, c3 and g2 and cannot coordinate in time to defend. If White declines the queen, it is worse: moves like 15.Qe2 or 15.Kf1 leave White a piece down with the same open king.
 
-When I checked the game with an engine afterwards, ...exf4 came out as one of the two best moves in the position, alongside the quieter ...Qxd1+ Nxd1 exf4. Both win, but only one of them makes for a story. It is never an easy decision in a rapid game with the clock running, but the position called for it, the attack worked, and I won.
+When I checked the game with an engine afterwards, 14...exf4 came out as one of the two best moves in the position, alongside the quieter 14...Qxd1+ 15.Nxd1 exf4. Both win, but only one of them makes for a story. It is never an easy decision in a rapid game with the clock running, but the position called for it, the attack worked, and I won.
+
+### How the game went
+
+White left the opening early with 6.Qa4+ and 7.Qc2, which let me win a pawn with 8...cxd4 9.exd4 Qxd4 and castle long with my queen in the centre. After the sacrifice, my knight went on a long trip, c5–b3–d2, and 22...Bxf3 23.Bxf3 Nxf3+ broke the last of White's cover. In the final position, 28...Nf5+ is a discovered check from the bishop on b6, and the knight hits the queen on g7, so White loses the queen as well.
+
+The full game:
+
+> Anil Kumar Gairola (1610) – Sourabh Joshi (1530), round 9, 0–1
+>
+> 1.d4 Nf6 2.c4 e6 3.Nc3 d5 4.g3 c5 5.e3 dxc4 6.Qa4+ Bd7 7.Qc2 Bc6 8.f3 cxd4 9.exd4 Qxd4 10.Bg2 Bc5 11.Nh3 Na6 12.a3 O-O-O 13.Bf4 e5 14.Rd1 exf4! 15.Rxd4 Bxd4 16.Nxf4 Rhe8+ 17.Kf1 Bb6 18.Bh3+ Kb8 19.Bg2 Nc5 20.Nfe2 Nb3 21.a4 Nd2+ 22.Ke1 Bxf3 23.Bxf3 Nxf3+ 24.Kf1 Ng4 25.Qxh7 Nd2+ 26.Kg2 Ne3+ 27.Kf2 Rh8 28.Qxg7 Nf5+ 0–1
 
 ## What I took away
 
